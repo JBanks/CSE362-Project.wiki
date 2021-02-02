@@ -28,7 +28,7 @@ Available GUIs will be as follows:
 * Solved - Where the user is presented with a celebratory screen
 * File access - Where the user is able to save or load game states
 
-In the Set-up mode, the user will be able to control the size of the cube by selecting dimensions in the form of <img src="https://render.githubusercontent.com/render/math?math=nxnxn">, where <img src="https://render.githubusercontent.com/render/math?math=n\in[2,4]">, however the default will be https://render.githubusercontent.com/render/math?math=3x3x3">.
+In the Set-up mode, the user will be able to control the size of the cube by selecting dimensions in the form of <img src="https://render.githubusercontent.com/render/math?math=nxnxn">, where <img src="https://render.githubusercontent.com/render/math?math=n\in[2,4]">, however the default will be <img src="https://render.githubusercontent.com/render/math?math=3x3x3">.
 
 ### Hardware Interfaces
 N/A
